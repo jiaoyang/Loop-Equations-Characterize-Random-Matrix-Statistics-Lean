@@ -1,0 +1,3 @@
+PASS: 403 Lean source files; 2594 theorem declarations; no proof placeholders, custom axiom declarations, or native_decide.
+PASS: all 402 project modules are reachable from the root import.
+This source audit complements kernel checking and theorem-hypothesis review.

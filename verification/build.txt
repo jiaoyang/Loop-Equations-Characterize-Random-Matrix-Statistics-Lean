@@ -1,0 +1,282 @@
+⚠ [2928/3401] Replayed BourgadeHuang.GaussianMoments
+warning: ././././BourgadeHuang/GaussianMoments.lean:52:77: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././BourgadeHuang/GaussianMoments.lean:53:26: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././BourgadeHuang/GaussianMoments.lean:75:39: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././BourgadeHuang/GaussianMoments.lean:75:48: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [2930/3401] Replayed BourgadeHuang.RationalBulk.RepulsionDerivative
+warning: ././././BourgadeHuang/RationalBulk/RepulsionDerivative.lean:36:8: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: ././././BourgadeHuang/RationalBulk/RepulsionDerivative.lean:36:8: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: ././././BourgadeHuang/RationalBulk/RepulsionDerivative.lean:25:4: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [2933/3401] Replayed BourgadeHuang.RationalBulk.SingularGaussianIntegrability
+warning: ././././BourgadeHuang/RationalBulk/SingularGaussianIntegrability.lean:36:23: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././BourgadeHuang/RationalBulk/SingularGaussianIntegrability.lean:36:52: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [2943/3401] Replayed BourgadeHuang.CMS.Basic
+warning: ././././BourgadeHuang/CMS/Basic.lean:71:64: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [2946/3401] Replayed BourgadeHuang.HierarchyCharacterization
+warning: ././././BourgadeHuang/HierarchyCharacterization.lean:70:6: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././BourgadeHuang/HierarchyCharacterization.lean:169:8: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: ././././BourgadeHuang/HierarchyCharacterization.lean:169:8: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [2953/3401] Replayed BourgadeHuang.NevanlinnaReconstruction
+warning: ././././BourgadeHuang/NevanlinnaReconstruction.lean:47:2: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [2989/3401] Replayed BourgadeHuang.InfiniteProductCoordinates
+warning: ././././BourgadeHuang/InfiniteProductCoordinates.lean:15:0: automatically included section variable(s) unused in theorem 'BourgadeHuang.infinitePi_eval_preimage':
+  [∀ (i : ι), StandardBorelSpace (V i)]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [∀ (i : ι), StandardBorelSpace (V i)] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3015/3401] Replayed BourgadeHuang.NevanlinnaLoop
+warning: ././././BourgadeHuang/NevanlinnaLoop.lean:226:2: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././BourgadeHuang/NevanlinnaLoop.lean:236:2: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3030/3401] Replayed BourgadeHuang.RationalBulk.FiniteLoopAlgebra
+warning: ././././BourgadeHuang/RationalBulk/FiniteLoopAlgebra.lean:25:49: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././BourgadeHuang/RationalBulk/FiniteLoopAlgebra.lean:184:2: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3034/3401] Replayed BourgadeHuang.RationalBulk.EventReduction
+warning: ././././BourgadeHuang/RationalBulk/EventReduction.lean:48:13: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [3041/3401] Replayed BourgadeHuang.RationalBulk.GaussianReferenceBridge
+warning: ././././BourgadeHuang/RationalBulk/GaussianReferenceBridge.lean:90:4: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [3051/3401] Replayed BourgadeHuang.HolomorphicProduct
+warning: ././././BourgadeHuang/HolomorphicProduct.lean:122:22: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+ℹ [3053/3401] Replayed BourgadeHuang.CanonicalProductFactor
+info: ././././BourgadeHuang/CanonicalProductFactor.lean:37:19: Try this: ring_nf
+⚠ [3055/3401] Replayed BourgadeHuang.ExponentialLoop
+warning: ././././BourgadeHuang/ExponentialLoop.lean:51:4: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3057/3401] Replayed BourgadeHuang.ExponentialSourceLimits
+warning: ././././BourgadeHuang/ExponentialSourceLimits.lean:16:15: unused variable `hC`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3059/3401] Replayed BourgadeHuang.CharacteristicRatioSource
+warning: ././././BourgadeHuang/CharacteristicRatioSource.lean:90:35: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3060/3401] Replayed BourgadeHuang.NevanlinnaDividedDifference
+warning: ././././BourgadeHuang/NevanlinnaDividedDifference.lean:104:23: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././BourgadeHuang/NevanlinnaDividedDifference.lean:104:68: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3074/3401] Replayed BourgadeHuang.IntegralPowerSeries
+warning: ././././BourgadeHuang/IntegralPowerSeries.lean:28:39: unused variable `hg0`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3081/3401] Replayed BourgadeHuang.CMS.Gauge
+warning: ././././BourgadeHuang/CMS/Gauge.lean:114:16: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: ././././BourgadeHuang/CMS/Gauge.lean:114:16: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: ././././BourgadeHuang/CMS/Gauge.lean:157:2: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././BourgadeHuang/CMS/Gauge.lean:245:41: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3102/3401] Replayed BourgadeHuang.CMS.ExplicitSolutions
+info: ././././BourgadeHuang/CMS/ExplicitSolutions.lean:41:22: Try this: ring_nf
+warning: ././././BourgadeHuang/CMS/ExplicitSolutions.lean:40:20: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././BourgadeHuang/CMS/ExplicitSolutions.lean:41:18: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././BourgadeHuang/CMS/ExplicitSolutions.lean:41:27: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././BourgadeHuang/CMS/ExplicitSolutions.lean:68:20: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3103/3401] Replayed BourgadeHuang.CMS.Clearing
+warning: ././././BourgadeHuang/CMS/Clearing.lean:54:2: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3107/3401] Replayed BourgadeHuang.CMS.BlockCoordinates
+warning: ././././BourgadeHuang/CMS/BlockCoordinates.lean:83:2: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [3146/3401] Replayed BourgadeHuang.CMS.PhysicalDominatingRays
+warning: ././././BourgadeHuang/CMS/PhysicalDominatingRays.lean:63:102: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: ././././BourgadeHuang/CMS/PhysicalDominatingRays.lean:63:102: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [3148/3401] Replayed BourgadeHuang.CMS.VolterraTail
+warning: ././././BourgadeHuang/CMS/VolterraTail.lean:27:84: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././BourgadeHuang/CMS/VolterraTail.lean:40:84: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3159/3401] Replayed BourgadeHuang.CMS.TriangularEvolution
+warning: ././././BourgadeHuang/CMS/TriangularEvolution.lean:55:37: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././BourgadeHuang/CMS/TriangularEvolution.lean:55:49: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././BourgadeHuang/CMS/TriangularEvolution.lean:114:91: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3183/3401] Replayed BourgadeHuang.CMS.ComplexPrimitiveODE
+warning: ././././BourgadeHuang/CMS/ComplexPrimitiveODE.lean:16:0: automatically included section variable(s) unused in theorem 'BourgadeHuang.CMS.integrable_doubleUnweight_tail':
+  [NormedSpace ℂ E]
+  [IsScalarTower ℝ ℂ E]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [NormedSpace ℂ E] [IsScalarTower ℝ ℂ E] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3194/3401] Replayed BourgadeHuang.CMS.ScaledRadialCalculus
+warning: ././././BourgadeHuang/CMS/ScaledRadialCalculus.lean:30:54: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3217/3401] Replayed BourgadeHuang.CMS.ConnectionTailBounds
+warning: ././././BourgadeHuang/CMS/ConnectionTailBounds.lean:35:16: unused variable `hB0`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3237/3401] Replayed BourgadeHuang.CMS.TwoScaleRays
+warning: ././././BourgadeHuang/CMS/TwoScaleRays.lean:109:63: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3238/3401] Replayed BourgadeHuang.CMS.BinaryPhaseWeights
+warning: ././././BourgadeHuang/CMS/BinaryPhaseWeights.lean:53:32: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3239/3401] Replayed BourgadeHuang.CMS.BinaryChargeRays
+warning: ././././BourgadeHuang/CMS/BinaryChargeRays.lean:109:62: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: ././././BourgadeHuang/CMS/BinaryChargeRays.lean:114:37: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: ././././BourgadeHuang/CMS/BinaryChargeRays.lean:109:62: 'positivity' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+warning: ././././BourgadeHuang/CMS/BinaryChargeRays.lean:114:37: 'positivity' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [3255/3401] Replayed BourgadeHuang.PolynomialLoopTests
+warning: ././././BourgadeHuang/PolynomialLoopTests.lean:156:36: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././BourgadeHuang/PolynomialLoopTests.lean:156:46: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././BourgadeHuang/PolynomialLoopTests.lean:156:111: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3257/3401] Replayed BourgadeHuang.BulkQuadraticMoments
+warning: ././././BourgadeHuang/BulkQuadraticMoments.lean:131:14: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3260/3401] Replayed BourgadeHuang.BulkCompactSources
+warning: ././././BourgadeHuang/BulkCompactSources.lean:45:0: automatically included section variable(s) unused in theorem 'BourgadeHuang.measurable_centered_source_uncurry':
+  [CompactSpace T]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompactSpace T] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3273/3401] Replayed BourgadeHuang.RationalChargeMatching
+warning: ././././BourgadeHuang/RationalChargeMatching.lean:31:5: unused variable `hq`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3279/3401] Replayed BourgadeHuang.RationalBulk.PolynomialTests
+warning: ././././BourgadeHuang/RationalBulk/PolynomialTests.lean:76:36: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././BourgadeHuang/RationalBulk/PolynomialTests.lean:76:46: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././BourgadeHuang/RationalBulk/PolynomialTests.lean:76:111: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3280/3401] Replayed BourgadeHuang.RationalBulk.BulkQuadratic
+warning: ././././BourgadeHuang/RationalBulk/BulkQuadratic.lean:54:4: 'norm_num' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [3282/3401] Replayed BourgadeHuang.RationalBulk.BulkExponential
+warning: ././././BourgadeHuang/RationalBulk/BulkExponential.lean:56:4: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3287/3401] Replayed BourgadeHuang.HyperbolicRatioPaths
+warning: ././././BourgadeHuang/HyperbolicRatioPaths.lean:139:59: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3289/3401] Replayed BourgadeHuang.HyperbolicRatioGrowth
+warning: ././././BourgadeHuang/HyperbolicRatioGrowth.lean:116:24: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././BourgadeHuang/HyperbolicRatioGrowth.lean:116:37: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3296/3401] Replayed BourgadeHuang.RationalBulk.ChargedTwoScaleNormalization
+warning: ././././BourgadeHuang/RationalBulk/ChargedTwoScaleNormalization.lean:87:4: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [3300/3401] Replayed BourgadeHuang.RationalBulk.ChargedGrowth
+warning: ././././BourgadeHuang/RationalBulk/ChargedGrowth.lean:152:68: unused variable `hK`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3302/3401] Replayed BourgadeHuang.RationalBulk.ChargedRayGrowth
+warning: ././././BourgadeHuang/RationalBulk/ChargedRayGrowth.lean:29:4: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3313/3401] Replayed BourgadeHuang.RationalBulk.Theorem15
+warning: ././././BourgadeHuang/RationalBulk/Theorem15.lean:145:12: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [3314/3401] Replayed BourgadeHuang.RationalBulk.EventLawTransfer
+warning: ././././BourgadeHuang/RationalBulk/EventLawTransfer.lean:54:11: unused variable `ω`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3318/3401] Replayed BourgadeHuang.RationalEdge.GaussianCenteredAlgebra
+warning: ././././BourgadeHuang/RationalEdge/GaussianCenteredAlgebra.lean:100:2: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3322/3401] Replayed BourgadeHuang.RationalEdge.GaussianEdgeScale
+warning: ././././BourgadeHuang/RationalEdge/GaussianEdgeScale.lean:40:4: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././BourgadeHuang/RationalEdge/GaussianEdgeScale.lean:139:4: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: ././././BourgadeHuang/RationalEdge/GaussianEdgeScale.lean:150:4: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3325/3401] Replayed BourgadeHuang.RationalEdge.EventReduction
+warning: ././././BourgadeHuang/RationalEdge/EventReduction.lean:48:13: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [3333/3401] Replayed BourgadeHuang.RationalEdge.GaussianEdgeReference
+warning: ././././BourgadeHuang/RationalEdge/GaussianEdgeReference.lean:19:4: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [3355/3401] Replayed BourgadeHuang.EdgeCMS.RootGeometry
+warning: ././././BourgadeHuang/EdgeCMS/RootGeometry.lean:41:32: try 'simp at hz' instead of 'simpa using hz'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+⚠ [3356/3401] Replayed BourgadeHuang.EdgeCMS.PhysicalGauge
+warning: ././././BourgadeHuang/EdgeCMS/PhysicalGauge.lean:157:18: `Function.update_same` has been deprecated: use `Function.update_self` instead
+warning: ././././BourgadeHuang/EdgeCMS/PhysicalGauge.lean:165:18: `Function.update_same` has been deprecated: use `Function.update_self` instead
+⚠ [3360/3401] Replayed BourgadeHuang.EdgeCMS.PhysicalChamber
+warning: ././././BourgadeHuang/EdgeCMS/PhysicalChamber.lean:136:52: this tactic is never executed
+note: this linter can be disabled with `set_option linter.unreachableTactic false`
+warning: ././././BourgadeHuang/EdgeCMS/PhysicalChamber.lean:136:52: 'ring' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [3361/3401] Replayed BourgadeHuang.EdgeCMS.PhysicalCoefficients
+warning: ././././BourgadeHuang/EdgeCMS/PhysicalCoefficients.lean:24:18: unused variable `z`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+info: ././././BourgadeHuang/EdgeCMS/PhysicalCoefficients.lean:49:6: Try this: ring_nf
+warning: ././././BourgadeHuang/EdgeCMS/PhysicalCoefficients.lean:49:2: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././BourgadeHuang/EdgeCMS/PhysicalCoefficients.lean:49:11: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././BourgadeHuang/EdgeCMS/PhysicalCoefficients.lean:135:51: unused variable `hcoll`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+warning: ././././BourgadeHuang/EdgeCMS/PhysicalCoefficients.lean:176:51: unused variable `hcoll`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3363/3401] Replayed BourgadeHuang.EdgeCMS.PhysicalNormalForm
+warning: ././././BourgadeHuang/EdgeCMS/PhysicalNormalForm.lean:67:4: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././BourgadeHuang/EdgeCMS/PhysicalNormalForm.lean:79:2: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././BourgadeHuang/EdgeCMS/PhysicalNormalForm.lean:138:4: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3374/3401] Replayed BourgadeHuang.RationalEdge.CompactSourceBounds
+warning: ././././BourgadeHuang/RationalEdge/CompactSourceBounds.lean:21:0: automatically included section variable(s) unused in theorem 'BourgadeHuang.RationalEdge.measurable_integratedSource':
+  [CompactSpace T]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [CompactSpace T] in theorem ...
+note: this linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [3376/3401] Replayed BourgadeHuang.RationalEdge.PolynomialTests
+warning: ././././BourgadeHuang/RationalEdge/PolynomialTests.lean:76:36: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././BourgadeHuang/RationalEdge/PolynomialTests.lean:76:46: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././BourgadeHuang/RationalEdge/PolynomialTests.lean:76:111: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3377/3401] Replayed BourgadeHuang.RationalEdge.EdgeQuadratic
+warning: ././././BourgadeHuang/RationalEdge/EdgeQuadratic.lean:69:14: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+warning: ././././BourgadeHuang/RationalEdge/EdgeQuadratic.lean:115:4: 'norm_num' tactic does nothing
+note: this linter can be disabled with `set_option linter.unusedTactic false`
+⚠ [3380/3401] Replayed BourgadeHuang.RationalEdge.EdgeExponential
+warning: ././././BourgadeHuang/RationalEdge/EdgeExponential.lean:65:4: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+note: this linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [3381/3401] Replayed BourgadeHuang.RationalEdge.ChargedPathBounds
+warning: ././././BourgadeHuang/RationalEdge/ChargedPathBounds.lean:64:5: unused variable `hδ`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3395/3401] Replayed BourgadeHuang.RationalEdge.EventLawTransfer
+warning: ././././BourgadeHuang/RationalEdge/EventLawTransfer.lean:54:11: unused variable `ω`
+note: this linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [3397/3401] Replayed BourgadeHuang.RationalEdge.PaperAssumptions
+warning: ././././BourgadeHuang/RationalEdge/PaperAssumptions.lean:113:12: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+warning: ././././BourgadeHuang/RationalEdge/PaperAssumptions.lean:130:12: try 'simp' instead of 'simpa'
+note: this linter can be disabled with `set_option linter.unnecessarySimpa false`
+Build completed successfully.

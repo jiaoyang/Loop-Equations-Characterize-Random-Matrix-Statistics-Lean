@@ -1,0 +1,69 @@
+'BourgadeHuang.RationalBulk.bourgade_huang_theorem_1_5' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BourgadeHuang.RationalBulk.bourgade_huang_theorem_1_5_anchored' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BourgadeHuang.RationalBulk.bourgade_huang_theorem_1_5_unbundled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BourgadeHuang.RationalBulk.bourgade_huang_theorem_1_5_paper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BourgadeHuang.RationalBulk.bourgade_huang_theorem_1_9' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BourgadeHuang.RationalBulk.bourgade_huang_theorem_1_9_anchored' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BourgadeHuang.RationalBulk.bourgade_huang_theorem_1_9_unbundled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BourgadeHuang.RationalBulk.bourgade_huang_theorem_1_9_paper' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BourgadeHuang.RationalEdge.bourgade_huang_theorem_1_11' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BourgadeHuang.RationalEdge.bourgade_huang_theorem_1_11_anchored' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BourgadeHuang.RationalEdge.bourgade_huang_theorem_1_11_unbundled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BourgadeHuang.RationalEdge.bourgade_huang_theorem_1_11_paper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BourgadeHuang.RationalEdge.bourgade_huang_theorem_1_12' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BourgadeHuang.RationalEdge.bourgade_huang_theorem_1_12_anchored' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BourgadeHuang.RationalEdge.bourgade_huang_theorem_1_12_unbundled' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BourgadeHuang.RationalEdge.bourgade_huang_theorem_1_12_paper' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BourgadeHuang.RationalEdge.gaussianBeta_finite_edge_loop' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BourgadeHuang.RationalEdge.gaussianBetaEdge_eventWeightedHierarchy' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BourgadeHuang.RationalEdge.airyBetaAnchoredLaw_unique' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BourgadeHuang.RationalEdge.gaussianBetaEdge_full_convergence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BourgadeHuang.RationalEdge.gaussianBetaEdge_vague_full_convergence' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BourgadeHuang.RationalEdge.gaussianBetaEdgeReference_law_unique' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BourgadeHuang.RationalEdge.anchored_law_eq_of_exactHierarchy_rational' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BourgadeHuang.RationalEdge.physicalNormalizedObservable_local_dilation_bound' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BourgadeHuang.EdgeCMS.SectorialData.exists_dilation_terminal_with_zero_jets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BourgadeHuang.EdgeCMS.SectorialData.exists_dilation_terminal_with_zero_germ' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BourgadeHuang.EdgeCMS.SectorialData.exists_terminal_zero_germ_of_dilation_nhds' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BourgadeHuang.EdgeCMS.SectorialData.locally_zero_of_squareFree' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+PASS: all 4224 imported project theorem constants audited; axioms: [propext, Quot.sound, Classical.choice].

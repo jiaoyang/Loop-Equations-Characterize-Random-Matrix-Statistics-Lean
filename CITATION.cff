@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: >-
+  Please cite the article below when using its mathematical results.
+  The Lean formalization is by Jiaoyang Huang.
+type: software
+title: "Loop Equations Characterize Random Matrix Statistics — Lean formalization"
+authors:
+  - family-names: Huang
+    given-names: Jiaoyang
+version: "1.0.0"
+license: MIT
+preferred-citation:
+  type: article
+  title: "Loop Equations Characterize Random Matrix Statistics"
+  authors:
+    - family-names: Bourgade
+      given-names: Paul
+    - family-names: Huang
+      given-names: Jiaoyang
+  year: 2026
+  doi: "10.48550/arXiv.2607.07617"
+  url: "https://arxiv.org/abs/2607.07617v2"

@@ -1,0 +1,12 @@
+# Lake dependencies and build products
+.lake/
+*.olean
+*.ilean
+
+# Local verification runs; the successful snapshot in verification/ is tracked.
+.verification-runs/
+
+# Editor, Python, and macOS generated files
+__pycache__/
+*.pyc
+.DS_Store

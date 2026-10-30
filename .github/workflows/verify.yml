@@ -1,0 +1,48 @@
+name: Verify Lean
+
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  verify:
+    name: Build and audit
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    env:
+      LANG: C.UTF-8
+      LC_ALL: C.UTF-8
+    steps:
+      - name: Check out source
+        uses: actions/checkout@v7
+
+      - name: Install pinned Lean and fetch dependencies
+        uses: leanprover/lean-action@v1
+        with:
+          auto-config: "false"
+          build: "false"
+          test: "false"
+          lint: "false"
+          use-mathlib-cache: "true"
+
+      - name: Build, audit, and record verification evidence
+        run: bash scripts/check.sh
+
+      - name: Check the generated snapshot
+        run: python3 scripts/verify.py --check-snapshot
+
+      - name: Upload verification logs
+        if: always()
+        uses: actions/upload-artifact@v7
+        with:
+          name: lean-verification
+          path: |
+            verification/
+            .verification-runs/
+          include-hidden-files: true
+          if-no-files-found: error
+          retention-days: 30

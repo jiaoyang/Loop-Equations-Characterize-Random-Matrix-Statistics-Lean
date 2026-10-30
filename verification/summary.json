@@ -1,0 +1,42 @@
+{
+  "title": "Loop Equations Characterize Random Matrix Statistics — Lean formalization",
+  "package": "bourgade_huang",
+  "library": "BourgadeHuang",
+  "version": "1.0.0",
+  "theorems": [
+    "1.5",
+    "1.9",
+    "1.11",
+    "1.12"
+  ],
+  "beta_scope": "Every positive rational beta",
+  "started_at_utc": "2026-10-30T20:02:44Z",
+  "verified_at_utc": "2026-10-30T20:03:32Z",
+  "lean_toolchain": "leanprover/lean4:v4.19.0",
+  "mathlib_version": "v4.19.0",
+  "mathlib_revision": "c44e0c8ee63ca166450922a373c7409c5d26b00b",
+  "build": "passed",
+  "source_audit": "passed",
+  "axiom_audit": "passed",
+  "exit_codes": {
+    "source_audit": 0,
+    "build": 0,
+    "axiom_audit": 0
+  },
+  "project_modules": 402,
+  "lean_source_files_including_audit": 403,
+  "source_theorem_declarations": 2594,
+  "audited_theorem_constants": 4224,
+  "permitted_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "observed_axioms": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "verification_command": "bash scripts/check.sh",
+  "verification_note": "This is a dated successful snapshot, not the status of future runs. Run python3 scripts/verify.py --check-snapshot to compare current files. Kernel and axiom checks establish the encoded statements; mathematical correspondence additionally requires reviewing definitions and hypotheses."
+}
