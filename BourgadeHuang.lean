@@ -2,3 +2,5 @@ import BourgadeHuang.RationalBulk.Theorem15
 import BourgadeHuang.RationalBulk.Theorem19
 import BourgadeHuang.RationalEdge.Theorem11
 import BourgadeHuang.RationalEdge.Theorem12
+import BourgadeHuang.EdgeCMS.GenericBoundedUniqueness
+import BourgadeHuang.EdgeCMS.Theorem65Article

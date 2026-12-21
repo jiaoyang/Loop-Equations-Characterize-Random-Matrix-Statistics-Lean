@@ -52,12 +52,40 @@ encoded mathematical definitions and hypotheses against the article.
 #print axioms BourgadeHuang.RationalEdge.gaussianBetaEdgeReference_law_unique
 #print axioms BourgadeHuang.RationalEdge.anchored_law_eq_of_exactHierarchy_rational
 
--- The genuine normalized-observable bound and bounded-solution uniqueness.
+-- Signed radial basis and elimination used in the two edge proofs.
+#print axioms BourgadeHuang.EdgeCMS.physical_radial_basis
+#print axioms BourgadeHuang.EdgeCMS.Modes.RadialBasis.basis
+#print axioms BourgadeHuang.EdgeCMS.Modes.Frame.eliminate
+#print axioms BourgadeHuang.EdgeCMS.SectorialData.physical_mode_only
+#print axioms BourgadeHuang.EdgeCMS.SectorialData.germ_proportional_of_rayJet
+#print axioms BourgadeHuang.RationalEdge.expectedChargedObservable_local_proportionality
+
+-- The normalized-observable bound and the separate terminal-map argument.
 #print axioms BourgadeHuang.RationalEdge.physicalNormalizedObservable_local_dilation_bound
 #print axioms BourgadeHuang.EdgeCMS.SectorialData.exists_dilation_terminal_with_zero_jets
 #print axioms BourgadeHuang.EdgeCMS.SectorialData.exists_dilation_terminal_with_zero_germ
 #print axioms BourgadeHuang.EdgeCMS.SectorialData.exists_terminal_zero_germ_of_dilation_nhds
 #print axioms BourgadeHuang.EdgeCMS.SectorialData.locally_zero_of_squareFree
+
+-- Theorem 6.5 and supporting results for arbitrary positive real beta.
+#print axioms BourgadeHuang.EdgeCMS.edgeOperator_commutator
+#print axioms BourgadeHuang.EdgeCMS.LocalRank.RankData.general_connection_flat
+#print axioms BourgadeHuang.EdgeCMS.LocalRank.prescribed_jet
+#print axioms BourgadeHuang.EdgeCMS.Theorem65.jetEquiv
+#print axioms BourgadeHuang.EdgeCMS.theorem_6_5_i
+#print axioms BourgadeHuang.EdgeCMS.Theorem65.convex_extension
+#print axioms BourgadeHuang.EdgeCMS.Theorem65.sector_existence
+#print axioms BourgadeHuang.EdgeCMS.Theorem65.independent_of_normalized_jets
+#print axioms BourgadeHuang.EdgeCMS.Theorem65.sector_logs
+#print axioms BourgadeHuang.EdgeCMS.Theorem65.incompatible_empty_jet
+#print axioms BourgadeHuang.EdgeCMS.Theorem65.not_as_printed
+#print axioms BourgadeHuang.EdgeCMS.Theorem65.correction_iff
+
+-- Equations (6.44) and (6.45) of the included article, and the scalar step in (8.46).
+#print axioms BourgadeHuang.EdgeCMS.Theorem65.revised_bounds_iff
+#print axioms BourgadeHuang.EdgeCMS.Theorem65.revised_sectorial_iff
+#print axioms BourgadeHuang.EdgeCMS.Theorem65.singleton_s_gap
+#print axioms BourgadeHuang.EdgeCMS.Theorem65.uniform_gap
 
 -- Audit every project theorem loaded through the complete Bourgade--Huang import.
 run_cmd do

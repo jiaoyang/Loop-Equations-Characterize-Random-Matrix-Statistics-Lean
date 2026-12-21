@@ -2,6 +2,10 @@
 
 Lean statements and proofs of Theorems **1.5, 1.9, 1.11, and 1.12** from Paul Bourgade and Jiaoyang Huang, [*Loop Equations Characterize Random Matrix Statistics*, arXiv:2607.07617v2](https://arxiv.org/abs/2607.07617v2), for **every positive rational β**.
 
+**Accompanying manuscript** · [Read the PDF](article/characterization.pdf) · [Self-contained LaTeX source](article/characterization.tex) · [Version notes](article/README.md)
+
+[Proof coverage](COVERAGE.md) · [Theorem 6.5 in Lean](THEOREM65.md) · [Verification results](verification/summary.json)
+
 | Theorem | Result | Source |
 |---|---|---|
 | 1.5 | The exact bulk loop hierarchy identifies the Sineβ law. | [Theorem15.lean](BourgadeHuang/RationalBulk/Theorem15.lean) |
@@ -54,8 +58,11 @@ This checks file integrity, not the proofs again. Run `bash scripts/check.sh` af
 
 The `.lake/` dependency and build cache is intentionally excluded from Git. Commit the Lean source, `lean-toolchain`, `lakefile.toml`, and `lake-manifest.json`.
 
-See [COVERAGE.md](COVERAGE.md) for the proof structure and precise scope. The edge proof uses bounded normalized analytic germs; it does not construct the article's full Theorem 6.5 sectorial basis. Irrational β and other results from the article are outside this project's stated coverage.
+See [COVERAGE.md](COVERAGE.md) for the proof structure and precise scope. The edge proof expands the normalized square-free jets in a basis of `2^d` radial modes and eliminates every nonphysical coefficient. [BranchSelection.lean](BourgadeHuang/EdgeCMS/BranchSelection.lean) states the radial result. The four law identification and convergence results concern rational β.
 
+### Theorem 6.5 for positive real β
+
+[Theorem65Rank.lean](BourgadeHuang/EdgeCMS/Theorem65Rank.lean) proves part (i) for every collision-free point. [Theorem65Sector.lean](BourgadeHuang/EdgeCMS/Theorem65Sector.lean) constructs independent holomorphic solutions on each ordered sector with prescribed jets at one point. [Theorem65Article.lean](BourgadeHuang/EdgeCMS/Theorem65Article.lean) proves that the estimates in (6.44) and (6.45) of the accompanying manuscript agree with the Lean formulation. The construction of a family with all the prescribed Airy asymptotics in part (ii) remains open in Lean. The proofs of Theorems 1.11 and 1.12 use the radial result above. See [the proof guide](THEOREM65.md).
 
 ## License and citation
 

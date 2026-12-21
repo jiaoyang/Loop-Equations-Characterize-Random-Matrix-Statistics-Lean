@@ -51,6 +51,16 @@
 'BourgadeHuang.RationalEdge.anchored_law_eq_of_exactHierarchy_rational' depends on axioms: [propext,
  Classical.choice,
  Quot.sound]
+'BourgadeHuang.EdgeCMS.physical_radial_basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BourgadeHuang.EdgeCMS.Modes.RadialBasis.basis' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BourgadeHuang.EdgeCMS.Modes.Frame.eliminate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BourgadeHuang.EdgeCMS.SectorialData.physical_mode_only' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BourgadeHuang.EdgeCMS.SectorialData.germ_proportional_of_rayJet' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BourgadeHuang.RationalEdge.expectedChargedObservable_local_proportionality' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
 'BourgadeHuang.RationalEdge.physicalNormalizedObservable_local_dilation_bound' depends on axioms: [propext,
  Classical.choice,
  Quot.sound]
@@ -66,4 +76,24 @@
 'BourgadeHuang.EdgeCMS.SectorialData.locally_zero_of_squareFree' depends on axioms: [propext,
  Classical.choice,
  Quot.sound]
-PASS: all 4224 imported project theorem constants audited; axioms: [propext, Quot.sound, Classical.choice].
+'BourgadeHuang.EdgeCMS.edgeOperator_commutator' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BourgadeHuang.EdgeCMS.LocalRank.RankData.general_connection_flat' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BourgadeHuang.EdgeCMS.LocalRank.prescribed_jet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BourgadeHuang.EdgeCMS.Theorem65.jetEquiv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BourgadeHuang.EdgeCMS.theorem_6_5_i' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BourgadeHuang.EdgeCMS.Theorem65.convex_extension' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BourgadeHuang.EdgeCMS.Theorem65.sector_existence' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BourgadeHuang.EdgeCMS.Theorem65.independent_of_normalized_jets' depends on axioms: [propext,
+ Classical.choice,
+ Quot.sound]
+'BourgadeHuang.EdgeCMS.Theorem65.sector_logs' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BourgadeHuang.EdgeCMS.Theorem65.incompatible_empty_jet' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BourgadeHuang.EdgeCMS.Theorem65.not_as_printed' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BourgadeHuang.EdgeCMS.Theorem65.correction_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BourgadeHuang.EdgeCMS.Theorem65.revised_bounds_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BourgadeHuang.EdgeCMS.Theorem65.revised_sectorial_iff' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BourgadeHuang.EdgeCMS.Theorem65.singleton_s_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+'BourgadeHuang.EdgeCMS.Theorem65.uniform_gap' depends on axioms: [propext, Classical.choice, Quot.sound]
+PASS: all 4786 imported project theorem constants audited; axioms: [propext, Quot.sound, Classical.choice].

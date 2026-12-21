@@ -15,6 +15,8 @@ Each result has an `_unbundled` statement, an `_anchored` statement, and a `_pap
 
 The targets are the full Gaussian beta bulk and soft-edge scaling limits for positive rational beta. The states encode locally finite counting measures, multiplicities, and an admissible Nevanlinna anchor including the allowed affine term. The loop integrals use the literal mixed half-plane hierarchy, including coincident parameters. [COVERAGE.md](../COVERAGE.md) describes the definitions, hypotheses, proof dependencies, and scope of the four results.
 
+The root also imports the [Theorem 6.5 development](../THEOREM65.md). It proves the exact local rank for positive real beta, independent holomorphic sector solutions with prescribed jets at one point, and the equivalence of the derivative bounds in the [accompanying manuscript](../article/characterization.pdf) with the Lean formulation. The Airy-normalized asymptotic construction in part (ii) remains open in Lean. The four main results are independent of that construction.
+
 ## Executed checks
 
 Run `bash scripts/check.sh` from the repository directory after fetching the mathlib cache. It performs the following checks:
